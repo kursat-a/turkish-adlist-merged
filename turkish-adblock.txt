@@ -1,6 +1,6 @@
 ! ============================================
 ! BİRLEŞTİRİLMİŞ TÜRKÇE ADBLOCK LİSTESİ
-! Güncelleme: 2026-11-29 01:00:54
+! Güncelleme: 2026-11-30 01:00:51
 ! Toplam Kural: 11144
 ! ============================================
 
@@ -4748,9 +4748,9 @@ taraftarium-24tv.com##a[href^="https://bit.ly/"]
 taraftarium.co##.topDuyuru
 taraftarium.co##div[class^="adsPanel"]
 taraftarium.tr##.stream-item-widget
-taraftarium24bjk32.com,taraftarium24tvizle.com###ad-pageskin
-taraftarium24bjk32.com,taraftarium24tvizle.com##.playerStrip
-taraftarium24bjk32.com,taraftarium24tvizle.com#%#//scriptlet('trusted-replace-node-text', 'script', 'prerollEnabled', '/prerollEnabled\s*:\s*true/g', 'prerollEnabled: false')
+taraftarium24bjk33.com,taraftarium24tvizle.com###ad-pageskin
+taraftarium24bjk33.com,taraftarium24tvizle.com##.playerStrip
+taraftarium24bjk33.com,taraftarium24tvizle.com#%#//scriptlet('trusted-replace-node-text', 'script', 'prerollEnabled', '/prerollEnabled\s*:\s*true/g', 'prerollEnabled: false')
 taraftarium24canlimacyayini.online,dizifilmbox.*##a[target="_blank"] > img[width="100%"][height="100%"]
 taraftarium24tvizle.com##.listAd
 taraftarium3-24.online##a[href="https://wa.me/447347044673"]
@@ -6848,7 +6848,7 @@ zirvedehaber.com##.header-ainfo
 ||blogger.googleusercontent.com/img/$domain=noingoaithatgiare.com|macizletaraftarium.online
 ||blogger.googleusercontent.com/img/$domain=patrongol42.cfd
 ||blogger.googleusercontent.com/img/$domain=patronmac102.cfd
-||blogger.googleusercontent.com/img/$domain=taraftarium24bjk32.com
+||blogger.googleusercontent.com/img/$domain=taraftarium24bjk33.com
 ||blogger.googleusercontent.com/img/$domain=x.palv2.cfd
 ||blogger.googleusercontent.com/img/*.gif$domain=taraftariummdeneme.blogspot.com
 ||blogger.googleusercontent.com/img/*/pshg-min-min.gif
@@ -10787,7 +10787,7 @@ zirvedehaber.com##.header-ainfo
 ||viagna.com/imgs/*.gif
 ||viagraeci.com/selcuksports/imgs/
 ||video-ad-stats.googlesyndication.com^
-||video.bsky.app/watch/*/playlist.m3u8$domain=taraftarium24bjk32.com
+||video.bsky.app/watch/*/playlist.m3u8$domain=taraftarium24bjk33.com
 ||video.ktkjmp.com^
 ||video.mcpuwpsh.com^
 ||video.mnaspm.com^
