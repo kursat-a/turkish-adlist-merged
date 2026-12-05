@@ -1,7 +1,7 @@
 ! ============================================
 ! BİRLEŞTİRİLMİŞ TÜRKÇE ADBLOCK LİSTESİ
-! Güncelleme: 2026-12-04 01:17:37
-! Toplam Kural: 11141
+! Güncelleme: 2026-12-05 01:00:55
+! Toplam Kural: 11139
 ! ============================================
 
 $image,redirect-rule=1x1-transparent.gif,domain=puhutv.com
@@ -284,8 +284,6 @@ $xmlhttprequest,third-party,denyallow=mega.co.nz|mega.nz|libs.baidu.com|ilfcdn.l
 720pizle6.com,720pizle7.com,720pizle8.com,720pizle9.com,720pizle10.com,720pizle11.com,720pizle12.com,720pizle13.com,720pizle14.com,720pizle15.com,720pizle16.com,720pizle17.com,720pizle18.com,720pizle19.com,720pizle20.com,720pizle21.com,720pizle22.com,720pizle23.com,720pizle24.com,720pizle25.com,720pizle26.com#?#.bx-sidebar-header:has(> div > div.w-full a[target="_blank"])
 720pizleme.*###sidebar > .sidebar-content:has(> .textwidget > p > a[target="_blank"])
 720pizleme.*,fullhdfilmizlett1.com##body > div[id^="filmcidayi"]
-720pizleplus.cc###text-8
-720pizleplus.cc##.footer-sticky
 720pvkizle.com##+js(addEventListener-defuser, click, popundr)
 724dinle.com##.moveItem
 7deniz.net###lock > div[style] > a[href][target="_blank"] > img
@@ -3508,6 +3506,7 @@ merlininkazani.com##.adsbygoogle
 merlininkazani.com##.detail > div[style*="min-height:"]:has(> div[id^="protag-MPU"])
 merlininkazani.com##.leader-board-row
 merlininkazani.com##a[href^="/banner-gosterimi?id="]
+merlininkazani.com##aside[data-placement-code]
 merlininkazani.com##div[id^="div-gpt-ad"]
 merlinscans.com##.adblock-overlay
 merlinscans.com##body > div[style*="position: fixed;"][style*="z-index: 999999;"]:has(> .ad-blocked-container)
@@ -5425,7 +5424,7 @@ www.ensonhaber.com##li:nth-of-type(1)
 www.fanatik.com.tr###\39 927946\,22420904089\/fanatik\/anasayfa\/header_728x90_masthead
 www.fanatik.com.tr##.fake_header > .header > .clearfix.container > .social_box
 www.filmoley.cc,filmgo2.org,filmmolly.com##.sayfa-sol > a[target="_blank"]
-www.filmoley.cc,onlinefilmizlee.com,hdfilmcixx.com,filmcus.org,safirfilm.vip,onlinedizi.sbs,sinemakolix.net,zerotik.com,filmifullizlet.com,filmseyretizlet.net,sinemadafilmizle.net,hdfilm.us,erotikjam.com,erotikkizle.com,kelebekfilmm1.com,tekparthdfilmizle.cc,yavuzfilmm.com,sinekolikk.com,kuzufilmizle1.com,yabancidizivip.com,ediziizle.com,tekparthdfilmizlesene.*,filmcusx.com,cristal.guru,vizyon18tv.com,korkuseli.com,sinemadafilmizle.org,erotikfimm.com,erotikgo.com,fullhdfilmcenneti.pro,filmgo1.com,puffytr.com,anizle.*,anizm.*,dizimore.com,dizirex.com,maxfilmizle.*,turkifsa.xyz,fullhdfilmizlesene.*,royalfilmizle.com,sinetiktok.com,uzaymanga.com,filmifullizle.online,sinemakolik.org,filmerotixxx.com,filmfc.com,filmizletv18.com,onlinefilmizle.site,playerzz.xyz,filmjr.org,asfilmizle.com,filmhe.com,tranimaci.*,hdfilmizle.org,siyahfilmizle.*,tafdi4.com,elzemfilm.org,tafdi3.com,hdfilmizle.in,dizicaps.*,filmizletv1.*,diziyou.co,fullhdfilmizle.*,fullfilmizle.*,sinepal.*,dizimag.eu,bumfilmizle1.com,yabancidizilertv.*,1080hdfilmizle.com,yabancidizibax.com,sinemangoo.org,sexfilmleriizle.com,fullhdfilm.*,geziforumu.com,efendim.xyz,dizipaltv.net,fluffcore.com,hdfilmcehennemizle.com,netfullfilmizle3.com,izlekolik.*,arrowizle.com,filmcus.com,sinemakolik.net,zarize.com,burdenfly.com,zzerotik.com,sinemafilmizle.net,filmkuzusu1.com,hdfilmcix.*,sinemadelisi.com,erotikfilmtube.com,dizipal.*,filmizletv.*,pornoanne.com,dizikorea.*,diziyo.*,diziboxx.com,dafflix.*,turkaliz.com,vkfilmizle.net,dizimov.*,shirl.club,turkcealtyazilipornom.com,fullhdfilmmodu2.*,hdfilmizletv.net,pembetv18.*,sinemaizle.co,hdfilmcehennem.live,efullizle.com,asyafanatiklerim.com,tranimeizle.*,volsex.com#%#//scriptlet('set-constant', 'puShown', 'true')
+www.filmoley.cc,onlinefilmizlee.com,hdfilmcixx.com,filmcus.org,safirfilm.vip,onlinedizi.sbs,sinemakolix.net,zerotik.com,filmifullizlet.com,filmseyretizlet.net,sinemadafilmizle.net,hdfilm.us,erotikjam.com,erotikkizle.com,kelebekfilmm1.com,tekparthdfilmizle.cc,yavuzfilmm.com,sinekolikk.com,kuzufilmizle1.com,yabancidizivip.com,ediziizle.com,tekparthdfilmizlesene.*,filmcusx.com,cristal.guru,vizyon18tv.com,korkuseli.com,sinemadafilmizle.org,erotikfimm.com,erotikgo.com,fullhdfilmcenneti.pro,filmgo1.com,puffytr.com,anizle.*,anizm.*,dizirex.com,maxfilmizle.*,turkifsa.xyz,fullhdfilmizlesene.*,royalfilmizle.com,sinetiktok.com,uzaymanga.com,filmifullizle.online,sinemakolik.org,filmerotixxx.com,filmfc.com,filmizletv18.com,onlinefilmizle.site,playerzz.xyz,filmjr.org,asfilmizle.com,filmhe.com,tranimaci.*,hdfilmizle.org,siyahfilmizle.*,tafdi4.com,elzemfilm.org,tafdi3.com,hdfilmizle.in,dizicaps.*,filmizletv1.*,diziyou.co,fullhdfilmizle.*,fullfilmizle.*,sinepal.*,dizimag.eu,bumfilmizle1.com,yabancidizilertv.*,1080hdfilmizle.com,yabancidizibax.com,sinemangoo.org,sexfilmleriizle.com,fullhdfilm.*,geziforumu.com,efendim.xyz,dizipaltv.net,fluffcore.com,hdfilmcehennemizle.com,netfullfilmizle3.com,izlekolik.*,arrowizle.com,filmcus.com,sinemakolik.net,zarize.com,burdenfly.com,zzerotik.com,sinemafilmizle.net,filmkuzusu1.com,hdfilmcix.*,sinemadelisi.com,erotikfilmtube.com,dizipal.*,filmizletv.*,pornoanne.com,dizikorea.*,diziyo.*,diziboxx.com,dafflix.*,turkaliz.com,vkfilmizle.net,dizimov.*,shirl.club,turkcealtyazilipornom.com,fullhdfilmmodu2.*,hdfilmizletv.net,pembetv18.*,sinemaizle.co,hdfilmcehennem.live,efullizle.com,asyafanatiklerim.com,tranimeizle.*,volsex.com#%#//scriptlet('set-constant', 'puShown', 'true')
 www.flv2mp3.by###bg-ssp-3018-1540873533735 > .bg-ssp-3018
 www.flv2mp3.by###div_netpub_banner_nqeyilyddme6n7tk5x4pd
 www.flv2mp3.by##.amMb78RPPU8tNuFfBZUD.sXMjiAYIyLfUvykrs3RT.uYZBnLDnIyswhKWzZLSW.VjIk2TJT4stQgyeHQSMo.YT4KyBxROV_k96PW_DLJ._Y4RX_iS668QQk_wmtaZ._4KjPzfFqnPyBgIgiXkX
@@ -5868,7 +5867,6 @@ zirvedehaber.com##.header-ainfo
 ||720piz.org/prk1.js
 ||720pizle6.com/main-functions.js?vs=
 ||720pizleme.*/rek/
-||720pizleplus.cc/rek/
 ||74b967be3a.68069795d1.com^
 ||77b0619134.fc29334d79.com^
 ||79.98.135.2/iby/*
