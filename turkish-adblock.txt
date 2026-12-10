@@ -1,7 +1,7 @@
 ! ============================================
 ! BİRLEŞTİRİLMİŞ TÜRKÇE ADBLOCK LİSTESİ
-! Güncelleme: 2026-12-09 01:00:55
-! Toplam Kural: 11140
+! Güncelleme: 2026-12-10 01:00:56
+! Toplam Kural: 11141
 ! ============================================
 
 $image,redirect-rule=1x1-transparent.gif,domain=puhutv.com
@@ -4033,6 +4033,7 @@ paratic.com##.stickySideAds
 paratic.com##.top-link-g
 paratic.com##a[href^="https://www.gcmforex.com/"]
 paratic.com#$?#.splide__list > li.splide__slide:has(> div.s-gcm-br) { remove: true; }
+parolla.app##aside[data-ad-rail]
 parselsorgu.tkgm.gov.tr###custom-popup
 pasada.com.tr###obi_random_banners_posts
 pasada.com.tr##.bc_random_banner
@@ -4216,7 +4217,7 @@ rotaborsa.com##.sticky-top-ad
 rotaborsa.com#$#body { padding-top: 0 !important; }
 rotaborsa.com#%#//scriptlet('trusted-replace-node-text', 'body', '-->', '/^-->$/', '')
 royalfilmizle.com,fulltimehdfilmizle.*,jetfilmizletv.net,evrenselfilm1.com,altyazilifilmizle3.com,indirmedenfilmizle.vip,fullfilmizle.*,izlehdfilm.net,1080pizle.net,tekparthdfilmizle.com,fullhdizle.*##.footer-sticky
-royaltv40.com##a[href^="https://t2ly.io/"]
+royaltv41.com##a[href^="https://t2ly.io/"]
 ruya-manga.com##.body-wrap > p[style="text-align: center;"]
 ruya-manga.com##a[href="https://cutt.ly/reklamsizokuma"]
 ruyalar.net##.site > div.code-block[style^="position: fixed; z-index: 999"]
