@@ -1,7 +1,7 @@
 ! ============================================
 ! BİRLEŞTİRİLMİŞ TÜRKÇE ADBLOCK LİSTESİ
-! Güncelleme: 2026-12-10 01:00:56
-! Toplam Kural: 11141
+! Güncelleme: 2026-12-11 01:00:56
+! Toplam Kural: 11135
 ! ============================================
 
 $image,redirect-rule=1x1-transparent.gif,domain=puhutv.com
@@ -28,7 +28,7 @@ $xmlhttprequest,third-party,denyallow=mega.co.nz|mega.nz|libs.baidu.com|ilfcdn.l
 .gif$~third-party,domain=giynikgazetesi.com|pandaspor.live
 .gif|$domain=/macboxtv\d+\.xyz$/
 .gif|$domain=24taraftarium12.xyz
-.gif|$domain=zevkdolu48.com
+.gif|$domain=zevkdolu56.com
 .mp4$media,redirect=noop-1s.mp4,domain=kultfilmler.com
 .mp4$~third-party,domain=fullhdizle.*|filmizlehdfilm.com|filmizletv.*|fullfilmizle.*|fullfilmizle.cc|fullhdfilmizle.*|fullhdfilmizletv.*|hdfilmcehennemi.*|hdfilmcix.*|hdfilmizlesene.org|sinema.cx
 .mp4$~third-party,domain=fullhdizle.*|filmizlehdfilm.com|filmizletv.*|fullfilmizle.*|fullhdfilmizle.*|fullhdfilmizletv.*|hdfilmcix.*|hdfilmizlesene.org|sinema.cx|hdfilmcehennemi.*
@@ -2832,6 +2832,8 @@ ihaledergisi.com##div[aria-labelledby$="ui-dialog-title-myPopUp"]
 ilacprospektusu.com##.altReklam
 ilacprospektusu.com##.rrReklam
 ilacrehberi.com###kt_2
+ilan.gov.tr##.banner-middle
+ilan.gov.tr##.banner-top
 ilan365.net##div[style^="min-height:300px;margin-top:"]
 ileilgili.org,nedirnasilneden.com##.post_reklam
 ilerihaber.org##div[class$="header_banner gizle"]
@@ -5739,15 +5741,6 @@ zaytung.com##div[id="300x250"]
 zaytung.com##div[id="728x90"]
 zebramo.com##.zebramo-screen > div.row > div[class] > a[target="_blank"] > img
 zeichenkram.de#@#div[id^="floatLayer"]
-zevkdolu48.com###hcExit
-zevkdolu48.com###tg-cta-container
-zevkdolu48.com##.banner-grid-wrap
-zevkdolu48.com##.onwin-top-wrap
-zevkdolu48.com##.pd-adbn
-zevkdolu48.com##a[href^="/tk/siteleriniz"]
-zevkdolu48.com##a[rel="nofollow noopener noreferrer sponsored"]
-zevkdolu48.com#$##mainVideo { display: block !important; }
-zevkdolu48.com#$##offerBox { display: none !important; }
 zirvedehaber.com##.header-ainfo
 |http*://*.hurriyet.com.tr/*/FlashDetect.js*
 |http*://*.hurriyet.com.tr/*TargetMapping.js*
@@ -8903,6 +8896,7 @@ zirvedehaber.com##.header-ainfo
 ||mackeyfi*.sbs/wp-content/uploads/*/wal*.png
 ||mackolik.com/Forum/Advertorial.aspx
 ||mackolik.com/GoogleBanner.htm
+||mackolik.com/js/adb.js
 ||mackolikftp.tuttur.com^
 ||macro.adnami.io^
 ||macvar*.live/wp-content/uploads/
