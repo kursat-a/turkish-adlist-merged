@@ -1,7 +1,7 @@
 ! ============================================
 ! BİRLEŞTİRİLMİŞ TÜRKÇE ADBLOCK LİSTESİ
-! Güncelleme: 2026-12-16 01:00:41
-! Toplam Kural: 11135
+! Güncelleme: 2026-12-17 01:00:38
+! Toplam Kural: 11136
 ! ============================================
 
 $image,redirect-rule=1x1-transparent.gif,domain=puhutv.com
@@ -1031,6 +1031,7 @@ btdunyasi.net##aside.sidebar > div.theiaStickySidebar > .container-wrapper:has(>
 btdunyasi.net##div[id^="tt-banner"]
 bthaber.com,asistanaliz.com##li[id^="grand_news_custom_ads-"]
 btt.community##.btt-sponsor-banner
+buders.com#%#//scriptlet('prevent-setTimeout', 'reklam-testi')
 buenosairesideal.com,pllsfored.co#%#//scriptlet('set-constant', 'config.adv', 'emptyObj')
 buenosairesideal.com,pllsfored.co,taraftarium.co##+js(set-constant, config.adv, {})
 bugun.com.tr##.ak_paylas_bar
