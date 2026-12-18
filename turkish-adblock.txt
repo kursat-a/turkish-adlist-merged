@@ -1,7 +1,7 @@
 ! ============================================
 ! BİRLEŞTİRİLMİŞ TÜRKÇE ADBLOCK LİSTESİ
-! Güncelleme: 2026-12-17 01:00:38
-! Toplam Kural: 11136
+! Güncelleme: 2026-12-18 01:00:39
+! Toplam Kural: 11139
 ! ============================================
 
 $image,redirect-rule=1x1-transparent.gif,domain=puhutv.com
@@ -5067,6 +5067,8 @@ turkanime.co#%#//scriptlet('set-local-storage-item', 'lscache-pop', '1')
 turkanime.co#?#.row > div[class^="col-"]:has(> div.panel > div#sponsored)
 turkanime.co#?#div[class^="col-xs-"] > .row > div[class^="col-xs-"] > .panel:has(> #sponsored)
 turkanime.co#@#.ad-placement
+turkanime.live##.pageskin-overlay
+turkanime.live##.pageskin-solid
 turkascihaberleri.com##.sidebar-add-place
 turkce-brosurler.com##.advertisements
 turkce-brosurler.com##div.banner-outer
@@ -10627,6 +10629,7 @@ zirvedehaber.com##.header-ainfo
 ||turizmdosyasi.com/userfiles/images/yeni_firuz_baglikaya.gif
 ||turk-ifsa*.com/api/popunder-config
 ||turk-ifsa*.com/api/preroll-event
+||turkanime.live/uploads/upload_$image
 ||turkcealtyazi.org/_popceh.js
 ||turkcell.api.useinsider.com^
 ||turkeyrank.com^
