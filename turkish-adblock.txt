@@ -1,7 +1,7 @@
 ! ============================================
 ! BİRLEŞTİRİLMİŞ TÜRKÇE ADBLOCK LİSTESİ
-! Güncelleme: 2026-12-18 01:00:39
-! Toplam Kural: 11139
+! Güncelleme: 2026-12-19 01:00:45
+! Toplam Kural: 11141
 ! ============================================
 
 $image,redirect-rule=1x1-transparent.gif,domain=puhutv.com
@@ -3375,6 +3375,8 @@ macsonuclari.com.tr##.tabloReklam
 macsonuclari.mobi##.arareklam
 macsonuclari.mobi##.rekbot
 macvar1056.live,macvar1057.live,macvar1058.live,macvar1059.live,macvar1060.live,macvar1061.live,macvar1062.live,macvar1063.live,macvar1064.live,macvar1065.live,macvar1066.live,macvar1067.live,macvar1068.live,macvar1069.live,macvar1070.live,macvar1071.live,macvar1072.live,macvar1073.live,macvar1074.live,macvar1075.live,macvar1076.live##.pageskin
+macvartv.live/banner
+macvartv.live/yayinbasliyor.png
 magazin.com.tr##div[class^="googlead_"]
 magazin.com.tr##div[style="position:relative;float:left;width:492px;"] > a > img
 magazinci.com##div[class^="banner-widget"]
