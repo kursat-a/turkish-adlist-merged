@@ -1,7 +1,7 @@
 ! ============================================
 ! BİRLEŞTİRİLMİŞ TÜRKÇE ADBLOCK LİSTESİ
-! Güncelleme: 2026-12-21 01:00:46
-! Toplam Kural: 11140
+! Güncelleme: 2026-12-22 01:00:41
+! Toplam Kural: 11141
 ! ============================================
 
 $image,redirect-rule=1x1-transparent.gif,domain=puhutv.com
@@ -3489,6 +3489,7 @@ memoryhackers.org,mangawt.com,oyunceviri.net,ggmyfriend.com,aofsoru.com,androidm
 memurlar.net###sticky-masthead
 memurlar.net##.PageWidth .default-widget > a[href][rel="nofollow"]
 memurlar.net##.content-items > a.click-tracker[targe]
+memurlar.net##.slot[data-bik-reklam]
 memurlar.net##.widget-300x600
 memurlar.net##.widget-336x280
 memurlar.net##.widget-580x400
