@@ -1,6 +1,6 @@
 ! ============================================
 ! BİRLEŞTİRİLMİŞ TÜRKÇE ADBLOCK LİSTESİ
-! Güncelleme: 2026-12-23 01:00:40
+! Güncelleme: 2026-12-24 01:00:42
 ! Toplam Kural: 11141
 ! ============================================
 
@@ -4222,7 +4222,7 @@ rotaborsa.com##.sticky-top-ad
 rotaborsa.com#$#body { padding-top: 0 !important; }
 rotaborsa.com#%#//scriptlet('trusted-replace-node-text', 'body', '-->', '/^-->$/', '')
 royalfilmizle.com,fulltimehdfilmizle.*,jetfilmizletv.net,evrenselfilm1.com,altyazilifilmizle3.com,indirmedenfilmizle.vip,fullfilmizle.*,izlehdfilm.net,1080pizle.net,tekparthdfilmizle.com,fullhdizle.*##.footer-sticky
-royaltv41.com##a[href^="https://t2ly.io/"]
+royaltv42.com##a[href^="https://t2ly.io/"]
 ruya-manga.com##.body-wrap > p[style="text-align: center;"]
 ruya-manga.com##a[href="https://cutt.ly/reklamsizokuma"]
 ruyalar.net##.site > div.code-block[style^="position: fixed; z-index: 999"]
