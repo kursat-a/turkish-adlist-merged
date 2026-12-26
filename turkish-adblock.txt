@@ -1,7 +1,7 @@
 ! ============================================
 ! BİRLEŞTİRİLMİŞ TÜRKÇE ADBLOCK LİSTESİ
-! Güncelleme: 2026-12-25 01:00:44
-! Toplam Kural: 11141
+! Güncelleme: 2026-12-26 01:00:42
+! Toplam Kural: 11144
 ! ============================================
 
 $image,redirect-rule=1x1-transparent.gif,domain=puhutv.com
@@ -1115,6 +1115,8 @@ canlitribun237.live,canlitribun238.live,canlitribun239.live,canlitribun240.live,
 canlitv.*###sabit_reklam
 canlitv.center###channel_reklam
 canlitv.center###sidebar_reklam
+canlitv.diy##a[rel="sponsored noopener"]
+canlitv.diy##div[aria-label="Kapat"]
 canlitvpap.com###inlineAdBanner
 canlitvpap.com###startupPopupOverlay
 canlitvpap.com###wheelModalOverlay
@@ -6983,6 +6985,7 @@ zirvedehaber.com##.header-ainfo
 ||canlimacizlemax*/r/$image
 ||canlitribun*.live/r/
 ||canlitribun*/r/$image
+||canlitv.diy/ta/ta.js
 ||canlitvpap.com/images/saltarka.png
 ||canlitvpap.com/images/saltstart.png
 ||canyouseem3.github.io/dosyalar/
