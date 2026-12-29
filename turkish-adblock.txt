@@ -1,6 +1,6 @@
 ! ============================================
 ! BİRLEŞTİRİLMİŞ TÜRKÇE ADBLOCK LİSTESİ
-! Güncelleme: 2026-12-28 01:00:38
+! Güncelleme: 2026-12-29 01:00:39
 ! Toplam Kural: 11144
 ! ============================================
 
@@ -6848,7 +6848,7 @@ zirvedehaber.com##.header-ainfo
 ||blogger.googleusercontent.com/img/$domain=mahsunsports.xyz
 ||blogger.googleusercontent.com/img/$domain=noingoaithatgiare.com|macizletaraftarium.online
 ||blogger.googleusercontent.com/img/$domain=patrongol42.cfd
-||blogger.googleusercontent.com/img/$domain=patronmac109.cfd
+||blogger.googleusercontent.com/img/$domain=patronmac110.cfd
 ||blogger.googleusercontent.com/img/$domain=taraftarium24bjk43.com
 ||blogger.googleusercontent.com/img/$domain=x.palv2.cfd
 ||blogger.googleusercontent.com/img/*.gif$domain=taraftariummdeneme.blogspot.com
@@ -7121,7 +7121,7 @@ zirvedehaber.com##.header-ainfo
 ||cdn.itemci.com/storage/images/rek/
 ||cdn.izooto.com^
 ||cdn.jsdelivr.net/*.mp4$domain=/patronmac\d+\.cfd$/
-||cdn.jsdelivr.net/*.mp4$domain=patronmac109.cfd
+||cdn.jsdelivr.net/*.mp4$domain=patronmac110.cfd
 ||cdn.jsdelivr.net/gh/$media,redirect=noopmp3-0.1s,domain=inat-tv.org|inattv.co
 ||cdn.jsdelivr.net/gh/jwplayer-pixel/jw@main/vast.js
 ||cdn.jsdelivr.net/gh/lookatusdoweneedu/v/*.mp4
