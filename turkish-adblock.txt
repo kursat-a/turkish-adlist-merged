@@ -1,7 +1,7 @@
 ! ============================================
 ! BİRLEŞTİRİLMİŞ TÜRKÇE ADBLOCK LİSTESİ
-! Güncelleme: 2026-12-29 01:00:39
-! Toplam Kural: 11144
+! Güncelleme: 2026-12-30 01:00:49
+! Toplam Kural: 11083
 ! ============================================
 
 $image,redirect-rule=1x1-transparent.gif,domain=puhutv.com
@@ -882,9 +882,6 @@ betewintv13.com,utanmazkizlar.com,azginkizlar.com##a[href^="https://cutt.ly/"]
 betexpertv173.live,betexpertv174.live,betexpertv175.live,betexpertv176.live,betexpertv177.live,betexpertv178.live,betexpertv179.live,betexpertv180.live,betexpertv181.live,betexpertv182.live,betexpertv183.live,betexpertv184.live,betexpertv185.live,betexpertv186.live,betexpertv187.live,betexpertv188.live,betexpertv189.live,betexpertv190.live##.pageskin
 betimtv.com##.navbar
 betistuta.club#%#//scriptlet('prevent-element-src-loading', 'script', 'pagead2.googlesyndication.com')
-betnistvizle.com###score-board
-betnistvizle.com##div[style="text-align: center; margin: 0 auto;"] > a[target="_blank"] > img
-betnistvizle.com,technopat.net,izle7.com,gamer.com.tr,haber7.com##.pageskin
 beyazgazete.com##.right > .right[style*="280px;"]
 beyazgazete.com##div[class="right"] > div[class="photo"][style="text-align:center;height:280px;"]
 beyazgazete.com##div[id^="ads-div-"]
@@ -5777,11 +5774,6 @@ zirvedehaber.com##.header-ainfo
 ||10007bets10.com^
 ||10008bets10.com^
 ||10009bets10.com^
-||100140bets10.com^
-||100141bets10.com^
-||10112bets10.com^
-||10114bets10.com^
-||10115bets10.com^
 ||10138642.fls.doubleclick.net^
 ||10276905.fls.doubleclick.net^
 ||10578444.fls.doubleclick.net^
@@ -5792,41 +5784,20 @@ zirvedehaber.com##.header-ainfo
 ||109.73.75.3^
 ||10978247.fls.doubleclick.net^
 ||10978658.fls.doubleclick.net^
-||11009bets10.com^
-||11296bets10.com^
 ||11353bets10.com^
 ||11363bets10.com^
-||11364bets10.com^
-||11365bets10.com^
-||11369bets10.com^
-||11374bets10.com^
-||11464bets10.com^
-||11473bets10.com^
 ||11573bets10.com^
 ||11586bets10.com^
 ||12112336.pix-cdn.org^
 ||12123059.fls.doubleclick.net^
-||1231betebet.com^
 ||12346775.fls.doubleclick.net^
-||12364bets10.com^
-||1240best10.com^
 ||1261mobilbahis.com^
-||1263best10.com^
-||1265mobilbahis.com^
-||1266best10.com^
-||1269best10.com^
 ||1271mobilbahis.com^
 ||12730450.fls.doubleclick.net^
-||1500bet10.com^
 ||1504bet10.com^
-||1508bels.com^
 ||1510bet10.com^
-||1511bet10.com^
 ||1513bet10.com^
 ||1514bet10.com^
-||1515bet10.com^
-||1519bet10.com^
-||1523bet10.com^
 ||1558334541.rsc.cdn77.org^
 ||1686607364.rsc.cdn77.org^
 ||195.33.251.69^
@@ -5842,7 +5813,6 @@ zirvedehaber.com##.header-ainfo
 ||2542116.fls.doubleclick.net^
 ||2mdn.net^
 ||2o7.net^
-||3089betnano.direct^
 ||30slotintv.live/view/theme/safir/img/pageskin0001.png
 ||3p-geo.yahoo.com^
 ||3p-udc.yahoo.com^
@@ -5854,10 +5824,7 @@ zirvedehaber.com##.header-ainfo
 ||4dex.io^
 ||4sync.com/download/shsSoQBN/dinamobet.mp4?
 ||510002161.collect.igodigital.com^
-||5201casibom.com^
-||5202casibom.com^
 ||5203casibom.com^
-||5205casibom.com^
 ||536001645.collect.igodigital.com^
 ||5371908.fls.doubleclick.net^
 ||5548155.fls.doubleclick.net^
@@ -5888,11 +5855,8 @@ zirvedehaber.com##.header-ainfo
 ||8digits.com^
 ||9012846.fls.doubleclick.net^
 ||9145021.fls.doubleclick.net^
-||9255bets10.com^
-||9256bets10.com^
 ||9410245.fls.doubleclick.net^
 ||9790515.fls.doubleclick.net^
-||9940casibom.com^
 ||9to5mac-com.videoplayerhub.com^
 ||a-ads.com^
 ||a.ad.gt^
@@ -5969,7 +5933,6 @@ zirvedehaber.com##.header-ainfo
 ||ad-maven.com^
 ||ad-plus.com.tr^
 ||ad-score.com^
-||ad-service.shop^
 ||ad.360yield-basic.com^
 ||ad.360yield.com^
 ||ad.a-ads.com^
@@ -6758,12 +6721,9 @@ zirvedehaber.com##.header-ainfo
 ||beintvcanliizle*.com/Uploads/*_canli-bein-izle-sides-2-130523.png
 ||belge.com.tr/*uploads/*/banner-
 ||besmeargleor.com^
-||betasus1399.com^
 ||betburdaaffiliates.com^
 ||betcdn.biz^
-||betcup.cc^
 ||betcup730.com^
-||betdeneme.xyz^
 ||betendads.com^
 ||betewintv*.com/view/theme/safir/img/betetwinpageskin.jpg
 ||betexpertv*.live/wp-content/uploads/
@@ -6774,7 +6734,6 @@ zirvedehaber.com##.header-ainfo
 ||betlox.com^
 ||betmatiktv*.com/*.gif
 ||betmoneytv*.live/Uploads/*_bmtvpageskin.jpeg
-||betnono2056.direct^
 ||betpaributv*.com/*.gif
 ||bettercallsaulizle.com/rklm/
 ||bettercallsaulizle.com/son.js
@@ -7473,6 +7432,7 @@ zirvedehaber.com##.header-ainfo
 ||d1upt0rqzff34l.cloudfront.net^
 ||d1wc0ojltqk24g.cloudfront.net^
 ||d1wix2gc2cgqis.cloudfront.net^
+||d1x8z4j3m8tru4.cloudfront.net^
 ||d2ef20sk9hi1u3.cloudfront.net^
 ||d2gi7ultltnc2u.cloudfront.net^
 ||d2hrivdxn8ekm8.cloudfront.net^
@@ -7511,7 +7471,6 @@ zirvedehaber.com##.header-ainfo
 ||dahahizli*.*/wp-content/uploads/*/Saha-468-in-60.jpg
 ||dahahizli*.*/wp-content/uploads/*/bycasino-masaustu-ban.png
 ||dahahizli*.*/wp-content/uploads/*/denemeBonusuVerenSiteler-son.png
-||dahmnrmhyhsjxx.com^
 ||dai.google.com^
 ||danesuffocate.com^
 ||danmeneldur.com^
@@ -7676,7 +7635,6 @@ zirvedehaber.com##.header-ainfo
 ||donanimarsivi.com/wp-content/uploads/2022/12/da-forum-amd-banner-3.jpg
 ||donanimhaber.com/ads/
 ||donanimhaber.com/static/forum/js/kelimereklam_script.js
-||dontmakethem.club^
 ||dosyauzantisi.com/js/ozel_reklam
 ||dotvpn.com^
 ||doubleclick.com^
@@ -8272,7 +8230,6 @@ zirvedehaber.com##.header-ainfo
 ||gorselcdn.com^$third-party
 ||gorselpanel.com^
 ||gorselpanel.com^$third-party
-||gr.hdream.cfd^
 ||graftonfishingsupply.com/dosyalar/
 ||grand-ads.com^
 ||gravityrd-services.com^
@@ -8527,7 +8484,6 @@ zirvedehaber.com##.header-ainfo
 ||imagestoo.com/*.xml
 ||imagizer.imageshack.us/a/img922/8810/wHDdVD.gif
 ||imagizer.imageshack.us/a/img923/6420/PNTRuG.gif
-||imajbet1149.com^
 ||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=haberler.com,important
 ||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=puhutv.com
 ||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=tv8bucuk.com
@@ -8684,6 +8640,7 @@ zirvedehaber.com##.header-ainfo
 ||js.rfp.fout.jp^
 ||js.sddan.com^
 ||js.tagon.co^
+||js.theads.io^
 ||js.wpadmngr.com^
 ||js.wpnsrv.com^
 ||jsc.adskeeper.co.uk^
@@ -8737,7 +8694,6 @@ zirvedehaber.com##.header-ainfo
 ||kimberlite.io^
 ||kimintelefonu.com/*_reklam
 ||kingads.mobi^
-||kingads2.org^
 ||kingbaba.org^
 ||kinja-com.videoplayerhub.com^
 ||kissmetrics.com^
@@ -8752,7 +8708,6 @@ zirvedehaber.com##.header-ainfo
 ||koinvizyon.com/wp-content/uploads/*/*-banner-*
 ||konhaber.com*/sahifeler/rkl/
 ||kopekturleri.org/wp-content/uploads/*/petzz.jpg$third-party
-||kops1.site^
 ||koreanturk.com/resimklasoru/bannersosyal
 ||koreanturk.com/resimklasoru/koredenkozmetik.jpg
 ||koredizileri.pw/img/hititbet_*.mp4$media,redirect=noop-1s.mp4
@@ -8887,7 +8842,6 @@ zirvedehaber.com##.header-ainfo
 ||lu9xve2c97l898gjjxv4.ballercap.com^
 ||lu9xve2c97l898gjjxv4.instantlymodern.com^
 ||luckyorange.com^
-||m-sekabet1340.com^
 ||m.addthis.com^
 ||m.addthisedge.com^
 ||m.doubleclick.net^
@@ -8897,7 +8851,6 @@ zirvedehaber.com##.header-ainfo
 ||ma1226-r.analytics.edgekey.net^
 ||macellan.online/allads/
 ||macizle*.com/uploads/1780998716_1141d42cc53bd7f19bdb.png
-||macizle*.com/uploads/1792408626_30490276835e43b5d732.png
 ||macizlee*.com/images/pia2/*.gif
 ||macizlevip*.sbs//wp-content/uploads/*.gif
 ||mackeyfi*.sbs/wp-content/uploads/*.gif
@@ -8964,7 +8917,6 @@ zirvedehaber.com##.header-ainfo
 ||mc-tr.com/auto/*.gif|
 ||mc.webvisor.com^
 ||mc.webvisor.org^
-||mc.webvisor.ru^
 ||mc.yandex.com.tr^
 ||mc.yandex.com^
 ||mc.yandex.ru^
@@ -9081,7 +9033,6 @@ zirvedehaber.com##.header-ainfo
 ||mobilbahis9105.com^
 ||mobilbahis9106.com^
 ||mobilbahis9107.com^
-||mobilbahis9920.com^
 ||mobilbahis9922.com^
 ||mobile-collector.newrelic.com^
 ||mobile-crash.newrelic.com^
@@ -9122,7 +9073,6 @@ zirvedehaber.com##.header-ainfo
 ||mordefter.com/ad_killer/handler.js
 ||motor1.push4site.com^
 ||mouseflow.com^
-||movturs.click^
 ||mp.4dex.io^
 ||mp.subservis.com^
 ||mp.subservis.com^$third-party
@@ -9316,7 +9266,6 @@ zirvedehaber.com##.header-ainfo
 ||optimizely.com^
 ||opus.analytics.yahoo.com^
 ||organikhit.com^
-||orhanbektas.com.tr^
 ||oringmedia.com^
 ||orjinalmarket.net^
 ||orjinalshop.net^
@@ -9638,7 +9587,6 @@ zirvedehaber.com##.header-ainfo
 ||r.resimlink.com/ZyRYl.jpg
 ||r.skimresources.com^
 ||r.tooplay.com^
-||r.yabancidizi.in^
 ||r10.net/bnnr/
 ||radar.cedexis.com^
 ||radioeksen.com/Content/Eksen/images/380x960_high.gif
@@ -9802,7 +9750,6 @@ zirvedehaber.com##.header-ainfo
 ||rlcdn.com^
 ||rndskittytor.com^
 ||ro55cpi1.xhamster.com^
-||rogxwgqovb.com^
 ||rosenberg.appmetrica.yandex.net^
 ||rot.spotsniper.ru^
 ||rotabetaffiliates.com^
@@ -9816,7 +9763,6 @@ zirvedehaber.com##.header-ainfo
 ||rpc.tapjoy.com^
 ||rpdn.relateddigital.com^
 ||rqd.qq.com/analytics^
-||rqr97sfd.xyz^
 ||rr3s4p9hfoptgmhna.ay.delivery^
 ||rrx68giz-06777725bc636d43e50625eef1c38c822ba0ceea-mob.d.aa.online-metrix.net^
 ||rrx68giz-474f4415ad616d50d5fca57649d097ad94f4f069-mob.d.aa.online-metrix.net^
@@ -10422,7 +10368,6 @@ zirvedehaber.com##.header-ainfo
 ||tags.tiqcdn.com^
 ||tagsadvancenative-glb8iionio2cozc.netdna-ssl.com^
 ||taiwebs.com^
-||tambetresmigirisim.vip^
 ||tamindir.com/api/ads/
 ||tamindir.com/img/pageskin/*
 ||tanidigital.com^
@@ -10612,7 +10557,6 @@ zirvedehaber.com##.header-ainfo
 ||trk.storyly.io^
 ||trk.techtarget.com^
 ||trkn.us^
-||trkwinaff13.com^
 ||trlink.pro^
 ||trpartners.io^$popup
 ||trplayer.site/vast.php
@@ -10950,9 +10894,6 @@ zirvedehaber.com##.header-ainfo
 ||ww38.main.termux-mirror.ml^
 ||ww5.w3xs.com^
 ||www.1261mobilbahis.com^
-||www.1265mobilbahis.com^
-||www.1505bet10.com^
-||www.1511bet10.com^
 ||www.acint.net^
 ||www.adsensecustomsearchads.com^
 ||www.affiliatepro.it^
@@ -11071,7 +11012,6 @@ zirvedehaber.com##.header-ainfo
 ||ycreklam.com^
 ||yebadu.com^
 ||yedimedia.net^
-||yelads2.life^
 ||yeniasya.com.tr/sites/yeniasya/static/*-kampanya
 ||yeniduzen.com/banner/
 ||yenifilmizle.org/wp-content/uploads/*.mp4
@@ -11098,7 +11038,6 @@ zirvedehaber.com##.header-ainfo
 ||yolculukterapisi.com/SubaruXV_1.mp4
 ||yolculukterapisi.com/wp-content/uploads/*/NewYork.gif
 ||yolculukterapisi.com/wp-content/uploads/*/fulltrip.gif
-||yonderdim.com^
 ||yoursitestatstube.ru^
 ||youtube.2cnt.net^
 ||youtube.cleverads.vn^
