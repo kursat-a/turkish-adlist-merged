@@ -1,6 +1,6 @@
 ! ============================================
 ! BİRLEŞTİRİLMİŞ TÜRKÇE ADBLOCK LİSTESİ
-! Güncelleme: 2026-12-30 01:00:49
+! Güncelleme: 2026-12-31 01:00:42
 ! Toplam Kural: 11083
 ! ============================================
 
@@ -4221,7 +4221,7 @@ rotaborsa.com##.sticky-top-ad
 rotaborsa.com#$#body { padding-top: 0 !important; }
 rotaborsa.com#%#//scriptlet('trusted-replace-node-text', 'body', '-->', '/^-->$/', '')
 royalfilmizle.com,fulltimehdfilmizle.*,jetfilmizletv.net,evrenselfilm1.com,altyazilifilmizle3.com,indirmedenfilmizle.vip,fullfilmizle.*,izlehdfilm.net,1080pizle.net,tekparthdfilmizle.com,fullhdizle.*##.footer-sticky
-royaltv42.com##a[href^="https://t2ly.io/"]
+royaltv43.com##a[href^="https://t2ly.io/"]
 ruya-manga.com##.body-wrap > p[style="text-align: center;"]
 ruya-manga.com##a[href="https://cutt.ly/reklamsizokuma"]
 ruyalar.net##.site > div.code-block[style^="position: fixed; z-index: 999"]
@@ -4754,9 +4754,9 @@ taraftarium-24tv.com##a[href^="https://bit.ly/"]
 taraftarium.co##.topDuyuru
 taraftarium.co##div[class^="adsPanel"]
 taraftarium.tr##.stream-item-widget
-taraftarium24bjk43.com,taraftarium24tvizle.com###ad-pageskin
-taraftarium24bjk43.com,taraftarium24tvizle.com##.playerStrip
-taraftarium24bjk43.com,taraftarium24tvizle.com#%#//scriptlet('trusted-replace-node-text', 'script', 'prerollEnabled', '/prerollEnabled\s*:\s*true/g', 'prerollEnabled: false')
+taraftarium24bjk44.com,taraftarium24tvizle.com###ad-pageskin
+taraftarium24bjk44.com,taraftarium24tvizle.com##.playerStrip
+taraftarium24bjk44.com,taraftarium24tvizle.com#%#//scriptlet('trusted-replace-node-text', 'script', 'prerollEnabled', '/prerollEnabled\s*:\s*true/g', 'prerollEnabled: false')
 taraftarium24canlimacyayini.online,dizifilmbox.*##a[target="_blank"] > img[width="100%"][height="100%"]
 taraftarium24tvizle.com##.listAd
 taraftarium3-24.online##a[href="https://wa.me/447347044673"]
@@ -6808,7 +6808,7 @@ zirvedehaber.com##.header-ainfo
 ||blogger.googleusercontent.com/img/$domain=noingoaithatgiare.com|macizletaraftarium.online
 ||blogger.googleusercontent.com/img/$domain=patrongol42.cfd
 ||blogger.googleusercontent.com/img/$domain=patronmac110.cfd
-||blogger.googleusercontent.com/img/$domain=taraftarium24bjk43.com
+||blogger.googleusercontent.com/img/$domain=taraftarium24bjk44.com
 ||blogger.googleusercontent.com/img/$domain=x.palv2.cfd
 ||blogger.googleusercontent.com/img/*.gif$domain=taraftariummdeneme.blogspot.com
 ||blogger.googleusercontent.com/img/*/pshg-min-min.gif
@@ -10731,7 +10731,7 @@ zirvedehaber.com##.header-ainfo
 ||viagna.com/imgs/*.gif
 ||viagraeci.com/selcuksports/imgs/
 ||video-ad-stats.googlesyndication.com^
-||video.bsky.app/watch/*/playlist.m3u8$domain=taraftarium24bjk43.com
+||video.bsky.app/watch/*/playlist.m3u8$domain=taraftarium24bjk44.com
 ||video.bsky.app/watch/*/video.m3u8$domain=streamcorecdn.com
 ||video.ktkjmp.com^
 ||video.mcpuwpsh.com^
