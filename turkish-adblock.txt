@@ -1,7 +1,7 @@
 ! ============================================
 ! BİRLEŞTİRİLMİŞ TÜRKÇE ADBLOCK LİSTESİ
-! Güncelleme: 2026-12-31 01:00:42
-! Toplam Kural: 11083
+! Güncelleme: 2027-01-01 01:00:39
+! Toplam Kural: 11086
 ! ============================================
 
 $image,redirect-rule=1x1-transparent.gif,domain=puhutv.com
@@ -4231,6 +4231,7 @@ sabah.com.tr###nativeAdvertorialZone
 sabah.com.tr###resmiIlanArticles
 sabah.com.tr##.advers
 sabah.com.tr##.banner
+sabah.com.tr##.billboard-wrap
 sabah.com.tr##.bitay-area
 sabah.com.tr##.box-adv
 sabah.com.tr##.currency-view
@@ -4245,9 +4246,11 @@ sabah.com.tr##.share
 sabah.com.tr##.social
 sabah.com.tr##.social.alt
 sabah.com.tr##.topDetail > div.col-sm-12:has(> div.advert)
+sabah.com.tr##.topDetail > div.pure-text-container:has(> div[data-bik-reklam])
 sabah.com.tr##body > .header-top:has(> .malker:only-child)
 sabah.com.tr##div.malker
 sabah.com.tr##div[ad]
+sabah.com.tr##div[class^="col-custom-"] > div[class^="col-"]:has(> div.advert)
 sabah.com.tr##div[data-area="Advert300x100"]
 sabah.com.tr##div[data-wbzone-loaded="728x90"]
 sabah.com.tr#$#header.advertControlArea { top: 0!important; }
